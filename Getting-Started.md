@@ -10,28 +10,17 @@ _I made this project using NetBeans so this tutorial assumes that you use NetBea
 
 ## 5. In projects window, right-click in _BookingManagment _and choose _Properties_
 
-## 6. Let's install the JavaDB drivers! Select _libraries _and in _Compile _tab press the _Add JAR/Folder_ button and choose to open the file on _C:\Program Files\Java\jdk1.8.0_92\db\lib\derbyclient.jar_ directory _(jdk version maybe be different)_.
+## 6. Let's install the JavaDB drivers! Select libraries and in Compile _tab press the Add JAR/Folder button and choose to open the file on _C:\Program Files\Java\jdk1.8.0_92\db\lib\derbyclient.jar_ directory (jdk version maybe be different).
 
-## 7. Open the _DatabaseConnectionJavaDB.java_ class from the project and ensure that main is exactly like below and run the file _(shift+f6 or right-click -> Run File)_
+## 7. Open the DatabaseConnectionJavaDB.java class from the project and ensure that main is exactly like below and run the file _(shift+f6 or right-click -> Run File)_
 `public static void main(String[] args) {`
         `new Internationalization();`
         `DatabaseConnection db = new DatabaseConnectionJavaDB();`
         `db.initializeRoomTable();`
     `}`
-## 8. Open the _HotelFrame.java_ class from the project and ensure that db initialization in constructor  is exactly like below
+## 8. Open the HotelFrame.java class from the project and ensure that db initialization in constructor  is exactly like below
   `db = new DatabaseConnectionJavaDB();`
-### Full code:
-`    public static DatabaseConnection db;`
-    `RoomPanel roomPanel;`
-    `BookingPanel bookingPanel;`
-    `private static final Font font = new Font("Arial", Font.BOLD, 30);`
-    `private JLabel panelTitle;`
 
-    `public HotelFrame() {`
-        `new Internationalization();`
-        `db = new DatabaseConnectionJavaDB();`
-
-        `//Rest of program's code`
-## 9. Run the _HotelFrame.java_ file. Congratulations, you make the app running!!! 
+## 9. Run the HotelFrame.java file. Congratulations, you make the app running!!! 
 
 ## 10. You could try to connect to Heroku Postgres or Azure MS SQL by adding the corresponded drivers, set the right properties in jdbcurl and call the appropriate class
