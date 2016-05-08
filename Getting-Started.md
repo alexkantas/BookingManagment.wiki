@@ -1,0 +1,3 @@
+_I made this project using NetBeans so this tutorial assumes that you use NetBeans , if you use some other IDE the shortcuts, paths and menus maybe be different but it's possible to do exactly the same task in your IDE (except running JAVA DB Server)_
+
+# 1. Download and install the [NetBeansIDE](https://netbeans.org/downloads/)_(select the bundle with JavaEE if you want the JavaDB Server)_ and [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
