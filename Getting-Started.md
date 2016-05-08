@@ -8,7 +8,7 @@ _I made this project using NetBeans so this tutorial assumes that you use NetBea
 
 ## 4. Follow the instructions [here](https://netbeans.org/kb/docs/ide/java-db.html) to set up the Java DB. Use Database Name: Hotel , User Name: alex and Password: alex so no need to change my code
 
-## 5. In projects window, right-click in BookingManagment and choose Properties
+## 5. In projects window, right-click in **BookingManagment **and choose **Properties**
 
 ## 6. Let install the JavaDB drivers! Select libraries and in Compile tab press the Add JAR/Folder button and choose to open the file on _C:\Program Files\Java\jdk1.8.0_92\db\lib\derbyclient.jar_ directory _(jdk version maybe be different)_.
 
