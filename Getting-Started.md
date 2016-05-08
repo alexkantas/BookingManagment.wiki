@@ -10,7 +10,7 @@ _I made this project using NetBeans so this tutorial assumes that you use NetBea
 
 ## 5. In projects window, right-click in _BookingManagment _and choose _Properties_
 
-## 6. Let's install the JavaDB drivers! Select libraries and in Compile _tab press the Add JAR/Folder button and choose to open the file on _C:\Program Files\Java\jdk1.8.0_92\db\lib\derbyclient.jar_ directory (jdk version maybe be different).
+## 6. Let's install the JavaDB drivers! Select libraries and in Compile _tab press the Add JAR/Folder button and choose to open the file on _ C:\Program Files\Java\jdk1.8.0_92\db\lib\derbyclient.jar _ directory _(jdk version maybe be different)_.
 
 ## 7. Open the DatabaseConnectionJavaDB.java class from the project and ensure that main is exactly like below and run the file _(shift+f6 or right-click -> Run File)_
 `public static void main(String[] args) {`
